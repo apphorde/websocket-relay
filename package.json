@@ -12,7 +12,7 @@
   "dependencies": {
     "@li3/web": "^0.2.41",
     "openid-client": "^6.8.8",
-    "ws": "^8.0.0"
+    "ws": "^8.23.0"
   },
   "scripts": {
     "start": "node index.js",
